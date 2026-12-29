@@ -2,7 +2,7 @@
 
 paragraph
 
-`
+
 
 ```
 This stage also requires the preparation of several documents before a penetration test can be conducted that must be signed by our client and us so that the declaration of consent can also be presented in written form if required. Otherwise the penetration test could breach the Computer Misuse Act. These documents include, but are not limited to:
@@ -16,6 +16,6 @@ Document	Timing for Creation
 7. Reports	During and after the conduc
 ```
 
-`
+
 
 ANS:`7`
